@@ -1,0 +1,28 @@
+.navbar {
+  background-color: #555;
+  padding: 10px;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav-item {
+  margin-right: 15px;
+  padding: 8px 12px;
+  color: white;
+  cursor: pointer;
+}
+
+
+.nav-item.active {
+  background-color: green;
+}
+
+
+.nav-item.login {
+  background-color: black;
+}
